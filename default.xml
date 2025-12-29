@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+	<default revision="scarthgap" sync-j="4"/>
+
+	<remote name="yocto" fetch="https://git.yoctoproject.org"/>
+	<remote name="oe"    fetch="https://github.com/openembedded"/>
+
+	<project name="poky" remote="yocto" path="sources/poky" revision="scarthgap">
+		<copyfile src="oe-init-build-env" dest="oe-init-build-env"/>
+	</project>
+	<project name="meta-openembedded" remote="oe" path="sources/meta-openembedded" revision="scarthgap"/>
+	<project name="meta-arm" remote="yocto" path="sources/meta-arm" revision="scarthgap"/>
+	<project name="meta-ti" remote="yocto" path="sources/meta-ti" revision="scarthgap"/>
+</manifest>
+
